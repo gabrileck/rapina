@@ -28,7 +28,7 @@ img { display: block; max-width: 100%; }
 .faixa { padding: clamp(48px, 7vw, 96px) var(--borda) 0; max-width: 1480px; margin: 0 auto; }
 .faixa h2 { font-size: clamp(36px, 4vw, 52px); margin-bottom: 14px; }
 .faixa > p, .faixa li, .modos p, .mapas p { color: var(--suave); }
-.mapas { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 28px; margin-top: 28px; }
+.mapas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 36px 28px; margin-top: 28px; }
 .mapas figure { margin: 0; }
 .mapas img { width: 100%; height: auto; border-radius: 8px; }
 .mapas h3 { font-size: 30px; margin: 18px 0 4px; }
